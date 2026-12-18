@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <title>Bebou.app</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFE3FF"/>
+      <stop offset="1" stop-color="#FFC9DE"/>
+    </linearGradient>
+    <radialGradient id="face" cx="0.42" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#FFEB85"/>
+      <stop offset="0.55" stop-color="#FFD23F"/>
+      <stop offset="1" stop-color="#F7A21B"/>
+    </radialGradient>
+    <linearGradient id="skin" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="140">
+      <stop offset="0" stop-color="#FFE676"/>
+      <stop offset="0.5" stop-color="#FFCB38"/>
+      <stop offset="1" stop-color="#F59C1A"/>
+    </linearGradient>
+    <radialGradient id="blush">
+      <stop offset="0" stop-color="#FF6F9C" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FF6F9C" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="faceclip"><circle cx="256" cy="214" r="168"/></clipPath>
+    <radialGradient id="eye" cx="0.5" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#5A3418"/>
+      <stop offset="1" stop-color="#2A1608"/>
+    </radialGradient>
+
+    <!-- hand, back visible, index finger pointing right -->
+    <g id="hand-shapes">
+      <path d="M28 46 Q32 14 68 0 Q86 -7 92 4 Q97 15 82 22 Q62 31 58 54 Z"/>
+      <path d="M2 56 Q0 30 30 28 L100 28 Q124 30 124 56 L121 102 Q118 130 88 130 L34 128 Q4 126 2 102 Z"/>
+      <path d="M88 29 L196 33 Q214 34 214 45 Q214 57 196 58 L88 62 Z"/>
+      <rect x="86" y="60" width="54" height="24" rx="12"/>
+      <rect x="84" y="82" width="49" height="23" rx="11.5"/>
+      <rect x="80" y="103" width="41" height="21" rx="10.5"/>
+    </g>
+    <g id="hand">
+      <use xlink:href="#hand-shapes" fill="#C47412" stroke="#C47412" stroke-width="9" stroke-linejoin="round"/>
+      <use xlink:href="#hand-shapes" fill="url(#skin)"/>
+      <g fill="none" stroke="#D5861A" stroke-width="3.5" stroke-linecap="round">
+        <path d="M106 62 L136 61"/><path d="M104 83 H128"/><path d="M100 104 H115"/>
+        <path d="M36 60 q16 -2 26 -14"/>
+        <path d="M142 37 q4 9 0 17" stroke-width="2.5" opacity="0.7"/>
+      </g>
+      <path d="M100 36 L192 39.5" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+      <path d="M52 17 Q64 8 78 4" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+    </g>
+  </defs>
+
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+
+  <!-- face -->
+  <ellipse cx="256" cy="398" rx="150" ry="20" fill="#B46AA0" opacity="0.18"/>
+  <circle cx="256" cy="216" r="172" fill="#C47412"/>
+  <circle cx="256" cy="214" r="168" fill="url(#face)"/>
+  <ellipse cx="200" cy="96" rx="80" ry="34" fill="#fff" opacity="0.28" transform="rotate(-18 200 96)"/>
+
+  <!-- cheeks -->
+  <g clip-path="url(#faceclip)"><ellipse cx="132" cy="272" rx="52" ry="34" fill="url(#blush)"/><ellipse cx="380" cy="272" rx="52" ry="34" fill="url(#blush)"/></g>
+
+  <!-- eyebrows -->
+  <g fill="none" stroke="#8A4B12" stroke-width="10" stroke-linecap="round">
+    <path d="M150 150 q30 -26 62 -14"/>
+    <path d="M362 150 q-30 -26 -62 -14"/>
+  </g>
+
+  <!-- eyes -->
+  <g>
+    <ellipse cx="192" cy="214" rx="40" ry="44" fill="url(#eye)"/>
+    <ellipse cx="320" cy="214" rx="40" ry="44" fill="url(#eye)"/>
+    <ellipse cx="192" cy="240" rx="24" ry="9" fill="#A9D0FF" opacity="0.5"/>
+    <ellipse cx="320" cy="240" rx="24" ry="9" fill="#A9D0FF" opacity="0.5"/>
+    <circle cx="178" cy="196" r="15" fill="#fff"/>
+    <circle cx="306" cy="196" r="15" fill="#fff"/>
+    <circle cx="208" cy="226" r="7" fill="#fff"/>
+    <circle cx="336" cy="226" r="7" fill="#fff"/>
+  </g>
+
+  <!-- mouth -->
+  <path d="M238 296 q9 -12 18 0 q9 -12 18 0" fill="none" stroke="#8A4B12" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- hands -->
+  <use xlink:href="#hand" transform="rotate(-16 254 376) translate(61.4 335.5) scale(0.9)"/>
+  <use xlink:href="#hand" transform="rotate(16 258 376) translate(450.6 335.5) scale(-0.9 0.9)"/>
+</svg>

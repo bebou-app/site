@@ -1,0 +1,26 @@
+{
+  "name": "bebou-home",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio home page for bebou.app.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && wrangler dev",
+    "test": "node --test test/*.test.mjs",
+    "ci": "npm run build && npm test",
+    "preview": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.162.0"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "fsevents@2.3.3": true,
+    "workerd@1.20261123.1": true
+  }
+}

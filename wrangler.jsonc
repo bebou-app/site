@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Static homepage (built into ./out) served by Cloudflare Workers.
+  "name": "home",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  },
+  // Apex domain on the bebou.app zone: Wrangler creates the DNS record and the certificate on deploy.
+  "routes": [
+    { "pattern": "bebou.app", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}
