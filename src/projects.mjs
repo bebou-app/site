@@ -15,12 +15,12 @@ export const APPS = [
     url: 'https://motion.bebou.app',
     icon: '/icons/motion.svg',
     description:
-      'Turn declarative TOML scenes, inline HTML/CSS, or raw captures into 4K 60/120 fps videos with WebGPU optical & game shaders right in your browser.',
+      'Write 3D programmatic motion scenes in TypeScript or Rust, run them live at 60/120 fps in WebGPU, and export crisp 4K MP4 videos.',
     previewAlt: 'Animated motion studio preview showing spring keyframes, camera frame, and timeline',
     facts: [
-      ['Engine', 'TOML + inline HTML/CSS, 3D WebGPU shaders & pixel fonts'],
-      ['Export', 'Client-side 4K H.264 MP4 at 60 or 120 fps'],
-      ['Source', 'Open-source CLI & engine at bebou-app/motion'],
+      ['Engine', 'TypeScript WebGPU Studio + native Rust Metal CLI'],
+      ['Looks', '6 HDR looks, raymarched 3D Liquid Glass & cinema bokeh'],
+      ['Export', 'WebCodecs 4K MP4 in browser or VideoToolbox on macOS'],
     ],
   },
   {
@@ -76,7 +76,7 @@ export const OTHER_PROJECTS = [
     name: 'bebou-motion',
     domain: 'github.com/bebou-app/motion',
     url: 'https://github.com/bebou-app/motion',
-    description: 'Open-source programmatic video engine and CLI with WebGPU motion blur and WebCodecs MP4 export.',
+    description: 'Open-source 3D programmatic video engine with a live WebGPU Studio and a native Rust Apple Metal CLI.',
     action: 'View on GitHub',
   },
   {
