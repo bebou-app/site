@@ -35,7 +35,7 @@ export const APPS = [
     facts: [
       ['Syntax', 'D2, Mermaid flowcharts, UML Class/Component/Deployment'],
       ['Styles', '5 themes, curated palettes, 90° steps or curves, sketch'],
-      ['Export', 'PNG, vector SVG, and PDF'],
+      ['Export', 'PNG, vector SVG, PDF, and 60 fps MP4 (web + Homebrew CLI)'],
     ],
   },
   {
